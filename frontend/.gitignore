@@ -1,0 +1,69 @@
+# =========================
+# Node Modules
+# =========================
+node_modules/
+**/node_modules/
+
+# =========================
+# Environment Variables (IMPORTANT)
+# =========================
+# Ignore ALL .env files anywhere
+**/.env
+**/.env.*
+!.env.example
+
+# =========================
+# Logs
+# =========================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Build / Production
+# =========================
+build/
+dist/
+.next/
+out/
+
+# =========================
+# React / Vite / CRA
+# =========================
+.cache/
+.vite/
+coverage/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# TypeScript
+# =========================
+*.tsbuildinfo
+
+# =========================
+# Database / Local files
+# =========================
+*.sqlite
+*.db
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+temp/
